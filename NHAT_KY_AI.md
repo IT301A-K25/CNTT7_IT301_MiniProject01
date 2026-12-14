@@ -1,5 +1,5 @@
 # NHẬT KÝ SỬ DỤNG AI – VOLTGO STATION
-- **Họ tên: Trần Đức Ngọc**
+- **Họ tên: Phan Tran Gia Khanh**
 - **Lớp: CNTT7**
 
 ## 1. Bối cảnh và phạm vi
